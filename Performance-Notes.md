@@ -9,7 +9,7 @@ Markdown.pl.
 
 There are two sets of "suites" (sets of .text files to convert) that I've been
 using for testing. One is a copy of **all the test cases** from the `test` dir (see
-[[TestingNotes]]). The second is a .text file for **every description and comment
+[[Testing-Notes]]). The second is a .text file for **every description and comment
 in the [Python Cookbook](http://code.activestate.com/langs/python/)**. To generate the performance suites run:
 
     cd perf

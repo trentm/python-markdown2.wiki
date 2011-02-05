@@ -7,11 +7,11 @@ core." However, a few optional extras are also provided.
 
 # Implemented Extras
 
- ** [[CodeFriendly]]: Disable `_` and `__` for `em` and `strong`.
+ ** [[Code-Friendly]]: Disable `_` and `__` for `em` and `strong`.
  ** [[Footnotes]]: support footnotes as in use on daringfireball.net and implemented in other Markdown processors (tho not in Markdown.pl v1.0.1).
- ** [[CodeColor]]: Pygments-based syntax coloring of `<code>` sections.
- ** [[LinkPatterns]]: Auto-link given regex patterns in text (e.g. bug number references, revision number references).
- ** [[CuddledLists]]: Allow lists to be cuddled to the preceding paragraph.
+ ** [[Code-Color]]: Pygments-based syntax coloring of `<code>` sections.
+ ** [[Link-Patterns]]: Auto-link given regex patterns in text (e.g. bug number references, revision number references).
+ ** [[Cuddled-Lists]]: Allow lists to be cuddled to the preceding paragraph.
  ** pyshell: Treats unindented Python interactive shell sessions as `<code>` blocks. (TODO: wiki page for this)
  * xml: Passes one-liner processing instructions and namespaced XML tags. (TODO: wiki page for this)
 
