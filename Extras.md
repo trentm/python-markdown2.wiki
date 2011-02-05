@@ -7,13 +7,13 @@ core." However, a few optional extras are also provided.
 
 # Implemented Extras
 
- ** [[Code-Friendly]]: Disable `_` and `__` for `em` and `strong`.
- ** [[Footnotes]]: support footnotes as in use on daringfireball.net and implemented in other Markdown processors (tho not in Markdown.pl v1.0.1).
- ** [[Code-Color]]: Pygments-based syntax coloring of `<code>` sections.
- ** [[Link-Patterns]]: Auto-link given regex patterns in text (e.g. bug number references, revision number references).
- ** [[Cuddled-Lists]]: Allow lists to be cuddled to the preceding paragraph.
- ** pyshell: Treats unindented Python interactive shell sessions as `<code>` blocks. (TODO: wiki page for this)
- * xml: Passes one-liner processing instructions and namespaced XML tags. (TODO: wiki page for this)
+- [[Code-Friendly]]: Disable `_` and `__` for `em` and `strong`.
+- [[Footnotes]]: support footnotes as in use on daringfireball.net and implemented in other Markdown processors (tho not in Markdown.pl v1.0.1).
+- [[Code-Color]]: Pygments-based syntax coloring of `<code>` sections.
+- [[Link-Patterns]]: Auto-link given regex patterns in text (e.g. bug number references, revision number references).
+- [[Cuddled-Lists]]: Allow lists to be cuddled to the preceding paragraph.
+- pyshell: Treats unindented Python interactive shell sessions as `<code>` blocks. (TODO: wiki page for this)
+- xml: Passes one-liner processing instructions and namespaced XML tags. (TODO: wiki page for this)
 
 
 # How to turn on extras
@@ -54,6 +54,6 @@ or:
 
 # extras TODO
 
-  ** smartypants (http://daringfireball.net/projects/smartypants/)
-  ** table of contents
-  * see a lot more in [TODO.txt](http://python-markdown2.googlecode.com/svn/trunk/TODO.txt)
+- smartypants (http://daringfireball.net/projects/smartypants/)
+- table of contents
+- see a lot more in [TODO.txt](http://python-markdown2.googlecode.com/svn/trunk/TODO.txt)
