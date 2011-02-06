@@ -19,6 +19,6 @@ Command-line usage:
 
 ## Discussion
 
-It is quite common for other Markdown implementations to disable intra-word emphasis either by default or with an extra. Examples are Stack Overflow, Github Flavored Markdown and PHP Markdown Extra -- though their details differ slightly (see issue 38 for some quick details). At the time of this writing python-markdown2 doesn't have a facility that disables **just** intra-word emphasis like some of the above. I may add one as part of issue 38.
+It is quite common for other Markdown implementations to disable intra-word emphasis either by default or with an extra. Examples are Stack Overflow, Github Flavored Markdown and PHP Markdown Extra -- though their details differ slightly (see [issue 38](https://github.com/trentm/python-markdown2/issues#issue/38) for some quick details). At the time of this writing python-markdown2 doesn't have a facility that disables **just** intra-word emphasis like some of the above. I may add one as part of [issue 38](https://github.com/trentm/python-markdown2/issues#issue/38).
 
 (Return to [[Extras]] page.)
