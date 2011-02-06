@@ -3,12 +3,10 @@
 The markdown2 sources' `test` sub-directory holding it's test suite.
 There are a number of test sets, each in its own directory:
 
-<table>
-  <tr><td>tm-cases</td><td>Cases I wrote while writing markdown2.py. Many of these are very small bits of text testing a specific part of the Markdown syntax.</td></tr>
-  <tr><td>markdowntest-cases</td><td>The test cases from the [MarkdownTest_1.0.zip package announce on the markdown-discuss list](http://six.pairlist.net/pipermail/markdown-discuss/2004-December/000909.html).</td></tr>
-  <tr><td>php-markdown-cases</td><td>Test cases included in the MDTest package [announce on markdow-discuss in July 2007](http://six.pairlist.net/pipermail/markdown-discuss/2007-July/000674.html).</td></tr>
-  <tr><td>php-markdown-extra-cases</td><td>Test cases included in the MDTest package (same as above) testing extra Markdown syntax that only PHP Markdown implements.</td></tr>
-</table>
+- **tm-cases**: Cases I wrote while writing markdown2.py. Many of these are very small bits of text testing a specific part of the Markdown syntax.
+- **markdowntest-cases**: The test cases from the [MarkdownTest_1.0.zip package announce on the markdown-discuss list](http://six.pairlist.net/pipermail/markdown-discuss/2004-December/000909.html).
+- **php-markdown-cases**: Test cases included in the MDTest package [announce on markdow-discuss in July 2007](http://six.pairlist.net/pipermail/markdown-discuss/2007-July/000674.html).
+- **php-markdown-extra-cases**: Test cases included in the MDTest package (same as above) testing extra Markdown syntax that only PHP Markdown implements.
 
 
 # markdown2.py test results
