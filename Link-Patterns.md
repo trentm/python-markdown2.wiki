@@ -19,7 +19,7 @@ appropriate links:
 
 Here is a script that uses link-patterns to auto-link WikiWords (for Wiki syntaxes that do that):
 
-http://code.google.com/p/python-markdown2/source/browse/trunk/sandbox/wiki.py
+<https://github.com/trentm/python-markdown2/blob/master/sandbox/wiki.py>
 
 
 ## link patterns file

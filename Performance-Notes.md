@@ -16,8 +16,8 @@ in the [Python Cookbook](http://code.activestate.com/langs/python/)**. To genera
     python gen_perf_cases.py
 
 I'd be very interested in other real-world performance suites. Please
-[log an issue](http://code.google.com/p/python-markdown2/issues/entry?summary=idea%20for%20new%20perf%20suite) if you have a suggestion for another perf suite that I should
-check.
+[log an issue](https://github.com/trentm/python-markdown2/issues) if you have a
+suggestion for another perf suite that I should check.
 
 
 # Timing comparisons
@@ -195,7 +195,3 @@ that implementor:
         22822    0.075    0.000    0.107    0.000 markdown.py:1410(_linesUntil)
         26431    0.075    0.000    0.075    0.000 markdown.py:219(__init__)
          5756    0.073    0.000   20.827    0.004 markdown.py:1599(convert)
-
-
- 
- 
