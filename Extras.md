@@ -7,7 +7,7 @@ core." However, a few optional extras are also provided.
 
 # Implemented Extras
 
-- [[Code Friendly]]: Disable `_` and `__` for `em` and `strong`.
+- [[code-friendly]]: Disable `_` and `__` for `em` and `strong`.
 - [[Footnotes]]: support footnotes as in use on daringfireball.net and implemented in other Markdown processors (tho not in Markdown.pl v1.0.1).
 - [[Code Color]]: Pygments-based syntax coloring of `<code>` sections.
 - [[Link Patterns]]: Auto-link given regex patterns in text (e.g. bug number references, revision number references).
