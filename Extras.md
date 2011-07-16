@@ -13,6 +13,7 @@ core." However, a few optional extras are also provided.
 - [[link-patterns]]: Auto-link given regex patterns in text (e.g. bug number references, revision number references).
 - [[cuddled-lists]]: Allow lists to be cuddled to the preceding paragraph.
 - [[pyshell]]: Treats unindented Python interactive shell sessions as `<code>` blocks. (TODO: wiki page for this)
+- [[wiki-tables]]: Google Code Wiki table syntax support.
 - xml: Passes one-liner processing instructions and namespaced XML tags. (TODO: wiki page for this)
 
 
