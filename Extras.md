@@ -56,4 +56,4 @@ or:
 
 - smartypants (http://daringfireball.net/projects/smartypants/)
 - table of contents
-- see a lot more in [TODO.txt](http://python-markdown2.googlecode.com/svn/trunk/TODO.txt)
+- see a lot more in [TODO.txt](https://github.com/trentm/python-markdown2/blob/master/TODO.txt)
