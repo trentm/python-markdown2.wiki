@@ -1,21 +1,25 @@
-# The "code-friendly" extra
+# `code-friendly` extra
 
-This extra **disables** the use of leading and trailing and (most importantly) **intra-word** emphasis and strong using underscores. These can easily get in the way when writing docs about source code with `variables_like_this` or (common in Python) like the following: `_my_internal_var`, `*version*`, `__init__`, `__repr__`, etc.
+The `code-friendly` extra **disables** the use of leading and trailing and
+(most importantly) **intra-word** emphasis and strong using underscores. These
+can easily get in the way when writing docs about source code with
+`variables_like_this` or (common in Python) like the following:
+`_my_internal_var`, `__version__`, `__init__`, `__repr__`, etc.
 
-Module usage:
+## command-line usage
+
+    $ cat foo.txt
+    use 'self.this_long_attr' for the *real* mccoy
+    $ markdown2 -x code-friendly
+    <p>use 'self.this<em>long</em>attr' for the <em>real</em> mccoy</p>
+
+## module usage
 
     >>> markdown2.markdown("use 'self.this_long_attr' for the *real* mccoy")
     "<p>use 'self.this<em>long</em>attr' for the <em>real</em> mccoy</p>\n"
     >>> markdown2.markdown("use 'self.this_long_attr' for the *real* mccoy",
     ...                    extras=["code-friendly"])
     "<p>use 'self.this_long_attr' for the <em>real</em> mccoy</p>\n"
-
-Command-line usage:
-
-    $ cat foo.txt
-    use 'self.this_long_attr' for the *real* mccoy
-    $ markdown2 -x code-friendly
-    <p>use 'self.this<em>long</em>attr' for the <em>real</em> mccoy</p>
 
 ## Discussion
 
