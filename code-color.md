@@ -1,4 +1,4 @@
-# the "code-color" extra
+# `code-color` extra
 
 (Note: This extra is still experimental. I'm not entirely happy with the
 ':::$lang' syntax at the start of code blocks to give the language.)

@@ -1,10 +1,6 @@
-# The "footnotes" extra
+# `footnotes` extra
 
-(Note: This extra is still a little experimental. The final result will be
-almost exactly as now, but I want to make sure the generated output is as close
-to other Markdown implementations as reasonable and possible.)
-
-Support for footnotes with the following syntax:
+The `footnotes` extra provides support for footnotes with the following syntax:
 
     This is a paragraph with a footnote. [^note-id]
     

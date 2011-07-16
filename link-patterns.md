@@ -1,6 +1,6 @@
-# The "link-patterns" extra
+# `link-patterns` extra
 
-The "link-patterns" extra enables mapping of given regex patterns in text to
+The `link-patterns` extra enables mapping of given regex patterns in text to
 links. The `link_patterns` list on the `Markdown` class provides
 the mapping.  
 

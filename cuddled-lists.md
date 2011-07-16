@@ -1,6 +1,8 @@
-# The "cuddled-lists" extra
+# `cuddled-lists` extra
 
-This extra allows a list to be cuddled to a preceding paragraph. (Normally a blank line is necessary between a leading paragraph and a bulleted list.) For example, with this extra, this text:
+The `cuddled-lists` extra allows a list to be cuddled to a preceding paragraph.
+(Normally a blank line is necessary between a leading paragraph and a bulleted
+list.) For example, with this extra, this text:
 
     I did these things:
     * bullet1
@@ -24,12 +26,12 @@ instead of the normal:
     * bullet2
     * bullet3</p>
 
-Example module usage:
-
-    >>> markdown2.markdown(text, extras=["cuddled-lists"])
-
-Example command-line usage:
+## command-line usage
 
     $ python markdown2.py -x cuddled-lists FOO.txt
+
+## module usage
+
+    >>> markdown2.markdown(text, extras=["cuddled-lists"])
 
 (Return to [[Extras]] page.)
