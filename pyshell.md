@@ -20,11 +20,11 @@ becomes this:
     'darwin'
     </code></pre>
 
-# Command-Line Usage
+## command-line usage
 
     $ python markdown2.py -x cuddled-lists FOO.txt
 
-# Module Usage
+## module usage
 
     >>> markdown2.markdown(text, extras=["cuddled-lists"])
 
