@@ -1,8 +1,8 @@
 # `pyshell` extra
 
-This allows one to have a Python interactive shell session (as identified by
-the `>>>` prompt) be interpreted as an indented pre block without having to
-indent it. For example, this text:
+The `pyshell` extra allows one to have a Python interactive shell session 
+(as identified by the `>>>` prompt) be interpreted as an indented 
+`<pre>`-block without having to indent it. For example, this text:
 
     This is how you can determine your operating system in Python:
 
