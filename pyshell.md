@@ -22,11 +22,11 @@ becomes this:
 
 ## command-line usage
 
-    $ python markdown2.py -x cuddled-lists FOO.txt
+    $ python markdown2.py -x pyshell FOO.txt
 
 ## module usage
 
-    >>> markdown2.markdown(text, extras=["cuddled-lists"])
+    >>> markdown2.markdown(text, extras=["pyshell"])
 
 
 (Return to [[Extras]] page.)
