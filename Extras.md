@@ -8,11 +8,20 @@ core." However, a few optional extras are also provided.
 # Implemented Extras
 
 - [[code-friendly]]: Disable `_` and `__` for `em` and `strong`.
-- [[footnotes]]: support footnotes as in use on daringfireball.net and implemented in other Markdown processors (tho not in Markdown.pl v1.0.1).
 - [[code-color]]: Pygments-based syntax coloring of `<code>` sections.
-- [[link-patterns]]: Auto-link given regex patterns in text (e.g. bug number references, revision number references).
 - [[cuddled-lists]]: Allow lists to be cuddled to the preceding paragraph.
+- [[footnotes]]: support footnotes as in use on daringfireball.net and implemented in other Markdown processors (tho not in Markdown.pl v1.0.1).
+- header-ids: Adds "id" attributes to headers. The id value is a slug of the header text. (TODO: wiki page for this)
+- html-classes: Takes a dict mapping html tag names (lowercase) to a string to use for a "class" tag attribute. Currently only supports "pre" and "code" tags. Add an issue if you require this for other tags.
+- [[link-patterns]]: Auto-link given regex patterns in text (e.g. bug number references, revision number references).
+- markdown-in-html: Allow the use of `markdown="1"` in a block HTML tag to
+  have markdown processing be done on its contents. Similar to
+  <http://michelf.com/projects/php-markdown/extra/#markdown-attr> but with
+  some limitations.
 - [[pyshell]]: Treats unindented Python interactive shell sessions as `<code>` blocks. (TODO: wiki page for this)
+- smarty-pants: Fancy quote, em-dash and ellipsis handling similar to <http://daringfireball.net/projects/smartypants/>. See [old issue 42](http://code.google.com/p/python-markdown2/issues/detail?id=42) for discussion. (TODO: wiki page for this)
+- toc: The returned HTML string gets a new "toc_html" attribute which is
+  a Table of Contents for the document. (experimental)
 - [[wiki-tables]]: Google Code Wiki table syntax support.
 - xml: Passes one-liner processing instructions and namespaced XML tags. (TODO: wiki page for this)
 
@@ -51,10 +60,3 @@ or:
       End:
       -->
 
-
-
-# extras TODO
-
-- smartypants (http://daringfireball.net/projects/smartypants/)
-- table of contents
-- see a lot more in [TODO.txt](https://github.com/trentm/python-markdown2/blob/master/TODO.txt)
