@@ -1,10 +1,19 @@
 # `code-color` extra
 
-(Note: This extra is still experimental. I'm not entirely happy with the
-':::$lang' syntax at the start of code blocks to give the language.)
+**DEPRECATED in version 1.3.0** Use the [[fenced-code-blocks]] extra instead. It has a cleaner syntax for specifying the language. The `code-color` extra will be removed from markdown2 in version 2.0 or so.
 
-Pygments-based syntax coloring (patch from Adam).
+Allows syntax coloring of a code block by prefixing the code block with ':::LANG'. E.g.:
 
-TODO: describe (this has been checked in now, use the source Luke! :)
+```
+Some Python code:
+
+    :::python
+    if True:
+        print "hi"
+```
+
+You must have the [pygments](http://pygments.org/) Python module installed for this to work.
+
+I was never that happy with the ':::LANG' syntax, so I'm happy to following [GFM's](http://github.github.com/github-flavored-markdown/) better syntax lead with [[fenced-code-blocks]].
 
 (Return to [[Extras]] page.)
