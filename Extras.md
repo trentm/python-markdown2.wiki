@@ -8,8 +8,9 @@ core." However, a few optional extras are also provided.
 # Implemented Extras
 
 - [[code-friendly]]: Disable `_` and `__` for `em` and `strong`.
-- [[code-color]]: Pygments-based syntax coloring of `<code>` sections.
+- [[code-color]]: (**DEPRECATED** Use `fenced-code-blocks` extra instead.) Pygments-based syntax coloring of `<code>` sections.
 - [[cuddled-lists]]: Allow lists to be cuddled to the preceding paragraph.
+- [[fenced-code-blocks]]: Allows a code block to not have to be indented by fencing it with '```' on a line before and after. Based on <http://github.github.com/github-flavored-markdown/> with support for syntax highlighting.
 - [[footnotes]]: support footnotes as in use on daringfireball.net and implemented in other Markdown processors (tho not in Markdown.pl v1.0.1).
 - header-ids: Adds "id" attributes to headers. The id value is a slug of the header text. (TODO: wiki page for this)
 - html-classes: Takes a dict mapping html tag names (lowercase) to a string to use for a "class" tag attribute. Currently only supports "pre" and "code" tags. Add an issue if you require this for other tags.
