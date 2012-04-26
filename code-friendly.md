@@ -10,8 +10,8 @@ can easily get in the way when writing docs about source code with
 
     $ cat foo.txt
     use 'self.this_long_attr' for the *real* mccoy
-    $ markdown2 -x code-friendly
-    <p>use 'self.this<em>long</em>attr' for the <em>real</em> mccoy</p>
+    $ markdown2 -x code-friendly foo.txt
+    <p>use 'self.this_long_attr' for the <em>real</em> mccoy</p>
 
 ## module usage
 
