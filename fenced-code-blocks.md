@@ -3,20 +3,29 @@
 It allows a code block to not have to be indented by fencing it
 with '```' on a line before and after. Based on [GFM](<http://github.github.com/github-flavored-markdown/).
 
-    Some code:
+Some code:
 
-    ```
-    print "hi"
-    ```
+>     ```
+>     print "hi"
+>     ```
+
+```
+print "hi"
+```
 
 It includes support for code syntax highlighting as per GFM. You must have
 the [pygments](http://pygments.org/) Python module installed for this to
 work.
 
-    ```python
-    if True:
-        print "hi"
-    ```
+>     ```python
+>     if True:
+>         print "hi"
+>     ```
+
+```python
+if True:
+    print "hi"
+```
 
 This obsolets the [[code-color]] extra.
 
