@@ -20,6 +20,7 @@ core." However, a few optional extras are also provided.
   <http://michelf.com/projects/php-markdown/extra/#markdown-attr> but with
   some limitations.
 - [[metadata]]: Extract metadata from a leading '---'-fenced block.
+- [[nofollow]]: Add `rel="nofollow"` to add `<a>` tags with an href. See <http://en.wikipedia.org/wiki/Nofollow>.
 - [[pyshell]]: Treats unindented Python interactive shell sessions as `<code>` blocks. (TODO: wiki page for this)
 - smarty-pants: Fancy quote, em-dash and ellipsis handling similar to <http://daringfireball.net/projects/smartypants/>. See [old issue 42](http://code.google.com/p/python-markdown2/issues/detail?id=42) for discussion. (TODO: wiki page for this)
 - toc: The returned HTML string gets a new "toc_html" attribute which is
