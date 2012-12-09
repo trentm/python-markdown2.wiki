@@ -27,6 +27,6 @@ if True:
     print "hi"
 ```
 
-This obsolets the [[code-color]] extra.
+This obsoletes the [[code-color]] extra.
 
 (Return to [[Extras]] page.)
