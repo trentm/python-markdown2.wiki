@@ -27,7 +27,7 @@ core." However, a few optional extras are also provided.
   a Table of Contents for the document. (experimental)
 - [[wiki-tables]]: Google Code Wiki table syntax support.
 - xml: Passes one-liner processing instructions and namespaced XML tags. (TODO: wiki page for this)
-
+- tag-friendly: Requires atx style headers to have a space between the # and the header text. Useful for applications that require twitter style tags to pass through the parser. 
 
 # How to turn on extras
 
