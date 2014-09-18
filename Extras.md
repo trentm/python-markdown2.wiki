@@ -25,6 +25,8 @@ core." However, a few optional extras are also provided.
 - smarty-pants: Fancy quote, em-dash and ellipsis handling similar to <http://daringfireball.net/projects/smartypants/>. See [old issue 42](http://code.google.com/p/python-markdown2/issues/detail?id=42) for discussion. (TODO: wiki page for this)
 - toc: The returned HTML string gets a new "toc_html" attribute which is
   a Table of Contents for the document. (experimental)
+- [[tables]]: Tables using the same format as [GFM](https://help.github.com/articles/github-flavored-markdown#tables)
+  and [PHP-Markdown Extra](https://michelf.ca/projects/php-markdown/extra/#table).
 - [[wiki-tables]]: Google Code Wiki table syntax support.
 - xml: Passes one-liner processing instructions and namespaced XML tags. (TODO: wiki page for this)
 - tag-friendly: Requires atx style headers to have a space between the # and the header text. Useful for applications that require twitter style tags to pass through the parser. 
