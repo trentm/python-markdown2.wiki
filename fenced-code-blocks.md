@@ -29,5 +29,6 @@ if True:
 
 This obsoletes the [[code-color]] extra.
 
-To really show colors , you need to add : one of pygment css files : https://github.com/richleland/pygments-css
+To really show colors you need to add one of pygment css files, see <https://github.com/richleland/pygments-css>.
+
 (Return to [[Extras]] page.)
