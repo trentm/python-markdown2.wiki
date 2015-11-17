@@ -15,7 +15,7 @@ core." However, a few optional extras are also provided.
 - header-ids: Adds "id" attributes to headers. The id value is a slug of the header text. (TODO: wiki page for this)
 - html-classes: Takes a dict mapping html tag names (lowercase) to a string to use for a "class" tag attribute. Currently only supports "pre", "code", and "img" tags. Add an issue if you require this for other tags.
 - [[link-patterns]]: Auto-link given regex patterns in text (e.g. bug number references, revision number references).
-- markdown-in-html: Allow the use of `markdown="1"` in a block HTML tag to
+- [[markdown-in-html]]: Allow the use of `markdown="1"` in a block HTML tag to
   have markdown processing be done on its contents. Similar to
   <http://michelf.com/projects/php-markdown/extra/#markdown-attr> but with
   some limitations.
