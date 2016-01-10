@@ -1,10 +1,8 @@
 # `code-friendly` extra
 
-The `code-friendly` extra **disables** the use of leading and trailing and
-(most importantly) **intra-word** emphasis and strong using underscores. These
-can easily get in the way when writing docs about source code with
-`variables_like_this` or (common in Python) like the following:
-`_my_internal_var`, `__version__`, `__init__`, `__repr__`, etc.
+The `code-friendly` extra disables the use of leading, trailing and --most importantly-- **intra-word** emphasis and strong using underscores. 
+
+These can easily get in the way when writing documents about source code that uses [snake_case](https://en.wikipedia.org/wiki/Snake_case) for programming language keywords, such as `variables_like_this` or (common in Python) like the following: `_my_internal_var`, `__version__`, `__init__`, `__repr__`, etc.
 
 ## command-line usage
 
@@ -23,6 +21,6 @@ can easily get in the way when writing docs about source code with
 
 ## Discussion
 
-It is quite common for other Markdown implementations to disable intra-word emphasis either by default or with an extra. Examples are Stack Overflow, Github Flavored Markdown and PHP Markdown Extra -- though their details differ slightly (see [issue 38](https://github.com/trentm/python-markdown2/issues#issue/38) for some quick details). At the time of this writing python-markdown2 doesn't have a facility that disables **just** intra-word emphasis like some of the above. I may add one as part of [issue 38](https://github.com/trentm/python-markdown2/issues#issue/38).
+It is quite common for other Markdown implementations to disable intra-word emphasis either by default or with an extra. Examples are StackOverflow, Github Flavored Markdown and the PHP Markdown Extra -- though their details differ slightly (see [issue 38](https://github.com/trentm/python-markdown2/issues#issue/38) for some quick details). At the time of this writing python-markdown2 doesn't have a facility that disables **just** intra-word emphasis like some of the above. I may add one as part of [issue 38](https://github.com/trentm/python-markdown2/issues#issue/38).
 
 (Return to [[Extras]] page.)
