@@ -1,6 +1,6 @@
 # `code-friendly` extra
 
-The `code-friendly` extra disables the use of leading, trailing and --most importantly-- **intra-word** emphasis and strong using underscores. 
+The `code-friendly` extra disables the use of leading, trailing and --most importantly-- **intra-word** emphasis (`<em>`) and strong (`<strong>`) using single or double underscores, respectively. 
 
 These can easily get in the way when writing documents about source code that uses [snake_case](https://en.wikipedia.org/wiki/Snake_case) for programming language keywords, such as `variables_like_this` or (common in Python) like the following: `_my_internal_var`, `__version__`, `__init__`, `__repr__`, etc.
 
