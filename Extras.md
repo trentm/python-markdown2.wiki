@@ -21,6 +21,7 @@ core." However, a few optional extras are also provided.
   some limitations.
 - [[metadata]]: Extract metadata from a leading '---'-fenced block.
 - [[nofollow]]: Add `rel="nofollow"` to add `<a>` tags with an href. See <http://en.wikipedia.org/wiki/Nofollow>.
+- [[numbering]]: Create counters to number tables, figures, equations and graphs.
 - [[pyshell]]: Treats unindented Python interactive shell sessions as `<code>` blocks. (TODO: wiki page for this)
 - smarty-pants: Fancy quote, em-dash and ellipsis handling similar to <http://daringfireball.net/projects/smartypants/>. See [old issue 42](http://code.google.com/p/python-markdown2/issues/detail?id=42) for discussion. (TODO: wiki page for this)
 - spoiler: A special kind of blockquote commonly hidden behind a click on [SO](https://stackoverflow.com). Syntax per <http://meta.stackexchange.com/a/72878>.
