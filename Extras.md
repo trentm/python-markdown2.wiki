@@ -12,7 +12,7 @@ core." However, a few optional extras are also provided.
 - [[cuddled-lists]]: Allow lists to be cuddled to the preceding paragraph.
 - [[fenced-code-blocks]]: Allows a code block to not have to be indented by fencing it with '```' on a line before and after. Based on <http://github.github.com/github-flavored-markdown/> with support for syntax highlighting.
 - [[footnotes]]: support footnotes as in use on daringfireball.net and implemented in other Markdown processors (tho not in Markdown.pl v1.0.1).
-- header-ids: Adds "id" attributes to headers. The id value is a slug of the header text. (TODO: wiki page for this)
+- [[header-ids]]: Adds "id" attributes to headers. The id value is a slug of the header text.
 - html-classes: Takes a dict mapping html tag names (lowercase) to a string to use for a "class" tag attribute. Currently only supports "pre", "code", and "img" tags. Add an issue if you require this for other tags.
 - [[link-patterns]]: Auto-link given regex patterns in text (e.g. bug number references, revision number references).
 - [[markdown-in-html]]: Allow the use of `markdown="1"` in a block HTML tag to
