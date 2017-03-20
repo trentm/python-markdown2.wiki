@@ -1,7 +1,7 @@
 # `fenced-code-blocks` extra
 
 It allows a code block to not have to be indented by fencing it
-with '```' on a line before and after. Based on [GFM](<http://github.github.com/github-flavored-markdown/).
+with ` ``` ` on a line before and after. Based on [GFM](http://github.github.com/github-flavored-markdown/).
 
 Some code:
 
