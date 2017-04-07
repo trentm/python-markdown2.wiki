@@ -29,6 +29,6 @@ if True:
 
 This obsoletes the [[code-color]] extra.
 
-To really show colors you need to add one of pygment css files, see <https://github.com/richleland/pygments-css>.
+To really show colors you need to add one of pygment css files, see <https://github.com/richleland/pygments-css>. Instead of directly using the css files, it's necessary to regenerate css files with the `div` class being `codehilite`. Simply change the `.highlight` into `.codehilite` in the `Makefile` and `make cssfiles`.
 
 (Return to [[Extras]] page.)
