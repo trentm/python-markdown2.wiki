@@ -53,6 +53,6 @@ html = markdown2.markdown(input, extras=["footnotes"], footnote_title="Jump back
 markdown = Markdown(extras=["footnotes"], footnote_title="Jump back to footnote %d in the text.", footnote_return_symbol="&#8617;")
 ```
 
-Both of these parameters are optional. If `footnote_title` is specified, it must contain `%d`. Both of these parameters will be included in the final HTML unescaped.
+Both of these parameters are optional. If `footnote_title` is specified, it must contain `%d`. Both of these parameters will be included in the final HTML unescaped after string formatting to replace `%d` with the number of the footnote.
 
 (Return to [[Extras]] page.)
