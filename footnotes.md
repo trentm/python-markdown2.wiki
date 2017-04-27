@@ -34,7 +34,7 @@ This is as close as I can tell is the favoured output from the following sources
 - http://six.pairlist.net/pipermail/markdown-discuss/2005-August/001442.html
 - http://six.pairlist.net/pipermail/markdown-discuss/2005-August/001480.html
 
-Notes:
+# Notes:
 
 - I couldn't tell from the markdown-discuss discussion on footnotes whether John Gruber meant that the current date was added as a suffix to the anchors in his private Markdown.pl or whether he was literally putting in the "YYYY-MM-DD" strings in his markdown text.
 - Daringfireball.net (John Gruber's) site uses the "footnoteBackLink" class on the backref `<a>`. Also, he does **not** add the `class="footnote-ref"` on `<sup>`. Neither of these jive with [what was described here](http://six.pairlist.net/pipermail/markdown-discuss/2005-August/001480.html).
@@ -42,5 +42,17 @@ Notes:
 
 [Patch](http://code.google.com/p/python-markdown2/issues/detail?id=1) partly
 from Adam Gomaa (thanks Adam!).
+
+# Configuration:
+
+The parameters `footnote_title` and `footnote_return_symbol` can be used to customise the title attribute of the return link in the footnote, and the contents of that link, respectively. This is especially useful for internationalisation.
+
+```
+html = markdown2.markdown(input, extras=["footnotes"], footnote_title="Jump back to footnote %d in the text.", footnote_return_symbol="&#8617;")
+
+markdown = Markdown(extras=["footnotes"], footnote_title="Jump back to footnote %d in the text.", footnote_return_symbol="&#8617;")
+```
+
+Both of these parameters are optional. If `footnote_title` is specified, it must contain `%d`. Both of these parameters will be included in the final HTML unescaped.
 
 (Return to [[Extras]] page.)
