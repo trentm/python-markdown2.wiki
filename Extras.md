@@ -7,13 +7,14 @@ core." However, a few optional extras are also provided.
 
 # Implemented Extras
 
+- `break-on-newline`: Replace single new line characters with `<br>` when `True`.
 - [[code-friendly]]: Disable `_` and `__` for `em` and `strong`.
 - [[code-color]]: (**DEPRECATED** Use `fenced-code-blocks` extra instead.) Pygments-based syntax coloring of `<code>` sections.
 - [[cuddled-lists]]: Allow lists to be cuddled to the preceding paragraph.
 - [[fenced-code-blocks]]: Allows a code block to not have to be indented by fencing it with '```' on a line before and after. Based on <http://github.github.com/github-flavored-markdown/> with support for syntax highlighting.
 - [[footnotes]]: support footnotes as in use on daringfireball.net and implemented in other Markdown processors (tho not in Markdown.pl v1.0.1).
 - [[header-ids]]: Adds "id" attributes to headers. The id value is a slug of the header text.
-- html-classes: Takes a dict mapping html tag names (lowercase) to a string to use for a "class" tag attribute. Currently only supports "pre", "code", "table" and "img" tags. Add an issue if you require this for other tags.
+- `html-classes`: Takes a dict mapping html tag names (lowercase) to a string to use for a "class" tag attribute. Currently only supports "pre", "code", "table" and "img" tags. Add an issue if you require this for other tags.
 - [[link-patterns]]: Auto-link given regex patterns in text (e.g. bug number references, revision number references).
 - [[markdown-in-html]]: Allow the use of `markdown="1"` in a block HTML tag to
   have markdown processing be done on its contents. Similar to
@@ -23,17 +24,17 @@ core." However, a few optional extras are also provided.
 - [[nofollow]]: Add `rel="nofollow"` to all `<a>` tags with an href. See <http://en.wikipedia.org/wiki/Nofollow>.
 - [[numbering]]: Create counters to number tables, figures, equations and graphs.
 - [[pyshell]]: Treats unindented Python interactive shell sessions as `<code>` blocks. (TODO: wiki page for this)
-- smarty-pants: Fancy quote, em-dash and ellipsis handling similar to <http://daringfireball.net/projects/smartypants/>. See [old issue 42](http://code.google.com/p/python-markdown2/issues/detail?id=42) for discussion. (TODO: wiki page for this)
-- spoiler: A special kind of blockquote commonly hidden behind a click on [SO](https://stackoverflow.com). Syntax per <http://meta.stackexchange.com/a/72878>.
-- target-blank-links: Add `target="_blank"` to all `<a>` tags with an href. This causes the link to be opened in a new tab upon a click.
-- toc: The returned HTML string gets a new "toc_html" attribute which is
+- `smarty-pants`: Fancy quote, em-dash and ellipsis handling similar to <http://daringfireball.net/projects/smartypants/>. See [old issue 42](http://code.google.com/p/python-markdown2/issues/detail?id=42) for discussion. (TODO: wiki page for this)
+- `spoiler`: A special kind of blockquote commonly hidden behind a click on [SO](https://stackoverflow.com). Syntax per <http://meta.stackexchange.com/a/72878>.
+- `target-blank-links`: Add `target="_blank"` to all `<a>` tags with an href. This causes the link to be opened in a new tab upon a click.
+- `toc`: The returned HTML string gets a new "toc_html" attribute which is
   a Table of Contents for the document. (experimental)
 - [[tables]]: Tables using the same format as [GFM](https://help.github.com/articles/github-flavored-markdown#tables)
   and [PHP-Markdown Extra](https://michelf.ca/projects/php-markdown/extra/#table).
 - [[use-file-vars]]: Look for an Emacs-style `markdown-extras` file variable to turn on Extras.
 - [[wiki-tables]]: Google Code Wiki table syntax support.
-- xml: Passes one-liner processing instructions and namespaced XML tags. (TODO: wiki page for this)
-- tag-friendly: Requires atx style headers to have a space between the # and the header text. Useful for applications that require twitter style tags to pass through the parser.
+- `xml`: Passes one-liner processing instructions and namespaced XML tags. (TODO: wiki page for this)
+- `tag-friendly`: Requires atx style headers to have a space between the # and the header text. Useful for applications that require twitter style tags to pass through the parser.
 
 
 # How to turn on extras
