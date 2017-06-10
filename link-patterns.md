@@ -55,4 +55,8 @@ Output
 u'<p><a href="http://www.google.com">http://www.google.com</a></p>\n'
 ```
 
+## Default link behaviour
+
+Without specifying the `link-patterns` extra, the module will use standard markdown link format `[text](link)`. Please note that it only allows the [URL schemas](https://github.com/trentm/python-markdown2/issues/257) http(s) and ftp; otherwise it outputs a bookmark link `#`.
+
 (Return to [[Extras]] page.)
