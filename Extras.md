@@ -53,6 +53,11 @@ and via the module interface:
     >>> markdowner.convert("*boo!*")
     <em>boo!</em>
 
+To turn on extras which require a arguments like html-classes turn on extras with a dictionary instead of an array:
+
+    >>> classesDict = {'img':'yourclassname'}
+    >>> markdowner  = Markdown(extras={"tables": None, "html-classes":classesDict})
+
 (**New in v1.0.1.2**) You can also now specify extras via the "markdown-extras"
 [emacs-style local variable](http://www.gnu.org/software/emacs/manual/html_node/emacs/Specifying-File-Variables.html) **in the markdown text**:
 
