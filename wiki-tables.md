@@ -1,7 +1,7 @@
 # `wiki-tables` extra
 
 The `wiki-tables` extra provides support for Google Code wiki-style
-tables as per <http://code.google.com/p/support/wiki/WikiSyntax#Tables>.
+tables.
 For example, this text:
 
     || *Year* || *Temperature (low)* || *Temperature (high)* ||
