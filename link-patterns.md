@@ -44,15 +44,29 @@ beginning with a hash (#) are comments.
 ```python
 from markdown2 import Markdown
 import re
-link_patterns=[(re.compile(r'((([A-Za-z]{3,9}:(?:\/\/)?)(?:[\-;:&=\+\$,\w]+@)?[A-Za-z0-9\.\-]+(:[0-9]+)?|(?:www\.|[\-;:&=\+\$,\w]+@)[A-Za-z0-9\.\-]+)((?:\/[\+~%\/\.\w\-_]*)?\??(?:[\-\+=&;%@\.\w_]*)#?(?:[\.\!\/\\\w]*))?)'),r'\1')]
+pattern = (
+    r'((([A-Za-z]{3,9}:(?:\/\/)?)'  # scheme
+    r'(?:[\-;:&=\+\$,\w]+@)?[A-Za-z0-9\.\-]+(:\[0-9]+)?'  # user@hostname:port
+    r'|(?:www\.|[\-;:&=\+\$,\w]+@)[A-Za-z0-9\.\-]+)'  # www.|user@hostname
+    r'((?:\/[\+~%\/\.\w\-_]*)?'  # path
+    r'\??(?:[\-\+=&;%@\.\w_]*)'  # query parameters
+    r'#?(?:[\.\!\/\\\w]*))?)'  # fragment
+    r'(?![^<]*?(?:<\/\w+>|\/?>))'  # ignore anchor HTML tags
+    r'(?![^\(]*?\))'  # ignore links in brackets (Markdown links and images)
+)
+link_patterns = [(re.compile(pattern),r'\1')]
 markdown=Markdown(extras=["link-patterns"],link_patterns=link_patterns)
 markdown.convert('http://www.google.com')
+markdown.convert('<a href="http://www.google.com">link</a>')
+markdown.convert('[link](http://www.google.com)')
 ```
 
 Output
 
 ```
 u'<p><a href="http://www.google.com">http://www.google.com</a></p>\n'
+u'<p><a href="http://www.google.com">link</a></p>\n'
+u'<p><a href="http://www.google.com">link</a></p>\n'
 ```
 
 ## Default link behaviour
