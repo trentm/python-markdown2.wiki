@@ -44,18 +44,23 @@ beginning with a hash (#) are comments.
 ```python
 from markdown2 import Markdown
 import re
-pattern = (
-    r'((([A-Za-z]{3,9}:(?:\/\/)?)'  # scheme
-    r'(?:[\-;:&=\+\$,\w]+@)?[A-Za-z0-9\.\-]+(:\[0-9]+)?'  # user@hostname:port
-    r'|(?:www\.|[\-;:&=\+\$,\w]+@)[A-Za-z0-9\.\-]+)'  # www.|user@hostname
-    r'((?:\/[\+~%\/\.\w\-_]*)?'  # path
-    r'\??(?:[\-\+=&;%@\.\w_]*)'  # query parameters
-    r'#?(?:[\.\!\/\\\w]*))?)'  # fragment
-    r'(?![^<]*?(?:<\/\w+>|\/?>))'  # ignore anchor HTML tags
-    r'(?![^\(]*?\))'  # ignore links in brackets (Markdown links and images)
+pattern = re.compile(
+    r"""
+        \b
+        (
+            (?:https?://|(?<!//)www\.)    # prefix - https:// or www.
+            \w[\w_\-]*(?:\.\w[\w_\-]*)*   # host
+            [^<>\s"']*                    # rest of url
+            (?<![?!.,:*_~);])             # exclude trailing punctuation
+            (?=[?!.,:*_~);]?(?:[<\s]|$))  # make sure that we're not followed by " or ', i.e. we're outside of href="...".
+        )
+    """,
+    re.X
 )
-link_patterns = [(re.compile(pattern),r'\1')]
-markdown=Markdown(extras=["link-patterns"],link_patterns=link_patterns)
+markdown = Markdown(
+    extras=["link-patterns"], 
+    link_patterns=[(pattern, r'\1')]
+)
 markdown.convert('http://www.google.com')
 markdown.convert('<a href="http://www.google.com">link</a>')
 markdown.convert('[link](http://www.google.com)')
