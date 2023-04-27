@@ -1,6 +1,8 @@
 # `code-color` extra
 
-**DEPRECATED in version 1.3.0** Use the [[fenced-code-blocks]] extra instead. It has a cleaner syntax for specifying the language. The `code-color` extra will be removed from markdown2 in version 2.0 or so.
+**REMOVED in version 2.4.7**  
+**DEPRECATED in version 1.3.0**
+Use the [[fenced-code-blocks]] extra instead. It has a cleaner syntax for specifying the language. The `code-color` extra will be removed from markdown2 in version 2.0 or so.
 
 Allows syntax coloring of a code block by prefixing the code block with ':::LANG'. E.g.:
 
