@@ -31,8 +31,9 @@ You can then link to sections like this: http://example.com/document.html#the-bo
 The IDs generated are ASCII with no special characters like spaces. A dash and a number are appended if necessary to keep the IDs unique.
 
 
-# To be completed...
+## Extra options
 
-- TODO: are there any other Markdown implementations that do this?
-
-(Return to [[Extras]] page.)
+This extra allows for the following configuration options:
+- `mixed` (bool, default `False`): enable parsing of pre-existing HTML header tags. Elements without IDs will have one generated and added.
+- `prefix` (string): prefix to be added to all generated header IDs
+- `reset-count` (bool, default `True`): reset the internal duplicate ID counter before converting new markdown snippets
