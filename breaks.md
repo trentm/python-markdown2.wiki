@@ -1,5 +1,3 @@
-# `breaks` extra
-
 The breaks extra, added in [2.4.11](https://github.com/trentm/python-markdown2/blob/master/CHANGES.md#python-markdown2-2411), allows you to control when hard breaks (`<br />`) are inserted into the markdown. This extra includes the functionality of the old [`break-on-newline` extra](https://github.com/trentm/python-markdown2/pull/130) (added in [2.2.0](https://github.com/trentm/python-markdown2/blob/master/CHANGES.md#python-markdown2-220)), which has been kept as an alias of `breaks`.
 
 ## Extra options
