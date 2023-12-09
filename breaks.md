@@ -24,13 +24,11 @@ But not this one, since it's at the end of the file</p>
 ### `on_backslash`
 ```markdown
 This line will have a line break \
-But not this one\
-Because the backslash has to have a space before it
+Due to the backslash
 ```
 ```html
 <p>This line will have a line break<br />
-But not this one<br />
-Because the backslash has to have a space before it</p>
+Due to the backslash</p>
 ```
 
 ## Module usage
