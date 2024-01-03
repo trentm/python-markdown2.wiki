@@ -2,7 +2,7 @@
 
 The `markdown-in-html` extra allows for the use of the `markdown="1"` attribute in a block HTML tag, to have markdown processing be done on its contents. It is similar to the [PHP Markdown-Attr Extra](http://michelf.com/projects/php-markdown/extra/#markdown-attr) but with some limitations.
 
-Note that for this to work, the Markdown syntax should not be in the same line as the block-level HTML element.
+From version `2.4.13`, putting Markdown syntax on the same line as the block-level HTML is supported. Prior to this, the HTML tags had to be on separate lines to the Markdown for this to work.
 
 ## command-line usage
 
