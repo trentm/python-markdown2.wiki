@@ -18,6 +18,7 @@ core." However, a few optional extras are also provided.
 - `highlightjs-lang`: Allows specifying the language which used for syntax
   highlighting when using fenced-code-blocks and highlightjs.
 - `html-classes`: Takes a dict mapping html tag names (lowercase) to a string to use for a "class" tag attribute. Currently only supports "pre", "code", "table" and "img" tags. Add an issue if you require this for other tags.
+- `latex`: Converts inline and block equations wrapped using `$...$` or `$$...$$` to MathML
 - [[link-patterns]]: Auto-link given regex patterns in text (e.g. bug number references, revision number references).
 - [[markdown-in-html]]: Allow the use of `markdown="1"` in a block HTML tag to
   have markdown processing be done on its contents. Similar to
