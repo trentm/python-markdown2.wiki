@@ -47,7 +47,6 @@ core." However, a few optional extras are also provided.
 - wavedrom: Support for generating Wavedrom digital timing diagrams
 - [[wiki-tables]]: Google Code Wiki table syntax support.
 - `xml`: Passes one-liner processing instructions and namespaced XML tags. (TODO: wiki page for this)
-- `tag-friendly`: Requires atx style headers to have a space between the # and the header text. Useful for applications that require twitter style tags to pass through the parser.
 - `task_list`: Allows github-style task lists (i.e. check boxes), see the [pull request](https://github.com/trentm/python-markdown2/pull/218). (TODO: wiki page for this). Notice: this extra's name `task_list` has an underscore, not a dash.
 - [[mermaid]]: Enables the [mermaid](https://mermaid-js.github.io/) support through the related fenced code block.
 
