@@ -8,9 +8,9 @@ From version `2.4.13`, putting Markdown syntax on the same line as the block-lev
 
 ```python
 import markdown2
-markdown2.markdown('<span markdown="1">_some text_</span>', extras=['markdown-in-html'])  # <span><i>some text</i></span>
+markdown2.markdown('<span markdown="1">_some text_</span>', extras=['markdown-in-html'])  # <span><em>some text</em></span>
 # can also use the shorter boolean attribute syntax
-markdown2.markdown('<span markdown>_some text_</span>', extras=['markdown-in-html'])  # <span><i>some text</i></span>
+markdown2.markdown('<span markdown>_some text_</span>', extras=['markdown-in-html'])  # <span><em>some text</em></span>
 ```
 
 ## command-line usage
