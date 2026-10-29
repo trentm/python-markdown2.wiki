@@ -74,6 +74,13 @@ u'<p><a href="http://www.google.com">link</a></p>\n'
 u'<p><a href="http://www.google.com">link</a></p>\n'
 ```
 
+## Text inside Markdown links
+
+The extra doesn't link text that is already the label of an inline Markdown
+link or image, such as `[see recipe 123](https://example.com)` or
+`![bug 234](bug.png)`, including when the label wraps onto another line.
+Only text outside such links is matched.
+
 ## Default link behaviour
 
 Without specifying the `link-patterns` extra, the module will use standard markdown link format `[text](link)`. Please note that it only allows the [URL schemas](https://github.com/trentm/python-markdown2/issues/257) http(s) and ftp; otherwise it outputs a bookmark link `#`.
