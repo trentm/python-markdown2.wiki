@@ -7,6 +7,8 @@ core." However, a few optional extras are also provided.
 
 # Implemented Extras
 
+Below is a list of extras, although is not always kept up to date. For the latest run `python markdown2.py --help`
+
 - [[admonitions]]: Enable parsing of RST admonitions.
 - [[breaks]]: Control where hard breaks are inserted in the markdown.
 - [[code-friendly]]: Disable `_` and `__` for `em` and `strong`.
